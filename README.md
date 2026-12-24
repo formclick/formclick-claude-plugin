@@ -18,6 +18,17 @@ Claude also uses these when your request matches, for example:
 - "Create an event registration form with name, email and ticket type."
 - "Summarise this week's answers to my Pricing enquiry form."
 
+## What Claude can do in your account
+
+With full access, the Formclick server's tools can:
+
+- **Create and publish:** `create_form` makes a form and publishes it at a public link, unless you ask for a draft. `create_html_form` makes a form backend that accepts submissions from your website.
+- **Change:** `update_form` can rename a form, publish it or take it offline, and change who gets notification emails, the redirect address and the success message.
+- **Send data out:** `add_webhook` makes Formclick send every new submission of a form, including personal data in the answers, to the web address you give. Notification emails go to the addresses you set.
+- **Remove:** `remove_webhook` deletes a webhook, so submissions stop going to that address.
+
+The other tools only read: your account name and email, plan and usage, forms and their settings, embed code and submissions. No tool can delete forms or submissions, make payments or change who has access to your account. With read-only access, Claude cannot create, change, send or remove anything.
+
 ## What it runs, sends and fetches
 
 - It connects to one service, the Formclick MCP server at `https://mcp.formclick.io/mcp`. That server works with your Formclick account.
