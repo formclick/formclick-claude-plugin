@@ -1,0 +1,15 @@
+{
+  "name": "formclick",
+  "displayName": "Formclick",
+  "version": "1.0.0",
+  "description": "Add working forms to websites, create shareable forms, chat forms and video forms, and review submissions with Formclick.",
+  "author": { "name": "Formtoolify Infotech Solutions Pvt Ltd", "url": "https://www.formclick.io" },
+  "homepage": "https://www.formclick.io/mcp",
+  "license": "MIT",
+  "keywords": ["forms", "html-forms", "form-backend", "contact-form", "surveys", "submissions"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.formclick.io/mcp",
+  "supportUrl": "https://www.formclick.io/contact",
+  "privacyPolicyUrl": "https://www.formclick.io/privacy",
+  "termsOfServiceUrl": "https://www.formclick.io/terms"
+}
